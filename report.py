@@ -21,6 +21,41 @@ def table(headers, rows, caption):
             f"<table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></figure>")
 
 
+def box(x, y, w, h, text, dark=False):
+    lines = text.split("|")
+    out = f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="3" fill="{"#e6e6e6" if dark else "#fff"}" stroke="#000" stroke-width=".7"/>'
+    for i, line in enumerate(lines):
+        ty = y + h/2 + (i - (len(lines)-1)/2)*10 + 3.5
+        out += f'<text x="{x+w/2}" y="{ty:.1f}" text-anchor="middle">{line}</text>'
+    return out
+
+
+def arrow(x1, y1, x2, y2):
+    return f'<path d="M{x1} {y1}L{x2} {y2}" stroke="#000" stroke-width=".7" marker-end="url(#a)"/>'
+
+
+def grouped(groups, series, values, top, ticks, height=150, legend_cols=2):
+    """Grouped bar chart; values[series][group]."""
+    shades = ("#ffffff","#d9d9d9","#a6a6a6","#737373","#404040","#000000")
+    n, inner = len(series), 290/len(groups)
+    bw = min(12, (inner-8)/n)
+    base = height - 32
+    svg = f'<svg viewBox="0 0 320 {height + 14*((n+legend_cols-1)//legend_cols) - 10}">'
+    for t in ticks:
+        y = base - t/top*(base-10)
+        svg += f'<path d="M26 {y:.1f}H316" stroke="#ddd"/><text x="22" y="{y+3.5:.1f}" text-anchor="end">{t:g}</text>'
+    for gi, g in enumerate(groups):
+        x0 = 30 + gi*inner + (inner - bw*n)/2
+        for si in range(n):
+            h = values[si][gi]/top*(base-10)
+            svg += f'<rect x="{x0+si*bw:.1f}" y="{base-h:.1f}" width="{bw-1:.1f}" height="{h:.1f}" fill="{shades[si]}" stroke="#000" stroke-width=".4"/>'
+        svg += f'<text x="{x0+bw*n/2:.1f}" y="{base+13}" text-anchor="middle">{g}</text>'
+    for si, name in enumerate(series):
+        x, y = 40 + (si % legend_cols)*(280/legend_cols), base + 22 + (si//legend_cols)*14
+        svg += f'<rect x="{x}" y="{y}" width="8" height="8" fill="{shades[si]}" stroke="#000" stroke-width=".4"/><text x="{x+12}" y="{y+8}">{name}</text>'
+    return svg + "</svg>"
+
+
 def chart(run, history):
     """Plot actual steps, allowing sparse validation updates."""
     points = [(row["step"], row[k]) for row in history for k in ("loss","dev_loss") if k in row]
@@ -68,7 +103,7 @@ table{width:100%;border-collapse:collapse;font-size:7.5pt;font-variant-numeric:t
 border-top:1px solid #000;border-bottom:1px solid #000}
 th,td{text-align:right;padding:1.5pt 2pt}th{border-bottom:.5px solid #000;font-weight:normal}
 th:first-child,td:first-child{text-align:left}
-.charts{display:grid;grid-template-columns:1fr 1fr;gap:2pt}.fig svg+svg{margin-top:4pt}
+.charts{display:grid;grid-template-columns:1fr 1fr;gap:2pt}.fig svg+svg{margin-top:4pt}svg.flow text{font-size:9px}svg.hist text{font-size:10px}
 svg{width:100%;font:13px "Times New Roman",serif;fill:#000}svg text{font-size:12px}
 article{margin:4pt 0;padding:3pt 0;border-top:.5px solid #000;border-bottom:.5px solid #000;break-inside:avoid}
 article p{text-indent:0;text-align:left;font-size:8.5pt;overflow-wrap:anywhere}
@@ -109,6 +144,9 @@ def pages():
     def diff(a,b,lang):
         return ppl[a]["test"][lang]/ppl[b]["test"][lang]-1
     ur,en = (diff("C80","C70",lang) for lang in ("ur","en"))
+    removed = table(["Split","Kept docs","Quality filter","Template","Overlap"],
+        [[f'{"Urdu" if k.startswith("ur") else "English"} {k.split("_")[1]}', f'{v["documents"]:,}', f'{v.get("filtered",0):,}',
+          f'{v.get("template",0):,}', f'{v.get("overlap",0):,}'] for k,v in stats.items()], "Documents removed by cleaning stage")
     mix = table(["Split","Urdu docs","Urdu tokens","English docs","English tokens"],
                 [[label]+[f'{stats[lang+"_"+split][k]:,}' for lang in ("ur","en") for k in ("documents","tokens")]
                  for label,split in (("Train pool","train"),("Validation","val"),("Test","test"))], "Corpus statistics by split")
@@ -138,12 +176,25 @@ def pages():
     yield "DATA", "Introduction and Data", f"""
     <h3>Two questions, four training runs</h3>
     <p>Can a compact language model improve Urdu prediction while retaining English? Does that change help it follow bilingual instructions? We varied the language mix at a fixed token budget, then compared two starting points for the same supervised fine-tuning (SFT) procedure.</p>
+    <figure class="fig"><svg class="flow" viewBox="0 0 320 196"><defs><marker id="a" viewBox="0 0 6 6" refX="6" refY="3" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L6 3L0 6z"/></marker></defs>
+    {box(5,5,150,30,"Urdu corpus (Assignment 1)|+ English Wikipedia replay",True)}{box(165,5,150,30,"Qwen2.5-0.5B base",True)}
+    {box(5,55,72,30,"CPT C70|70% Urdu")}{box(83,55,72,30,"CPT C80|80% Urdu")}
+    {arrow(41,35,41,55)}{arrow(119,35,119,55)}{arrow(200,35,78,57)}{arrow(205,35,150,55)}
+    {box(5,105,150,30,"Select: lowest Urdu val PPL|English val PPL within +5%")}
+    {arrow(41,85,60,105)}{arrow(119,85,100,105)}
+    {box(5,155,150,30,"F: CPT winner + SFT")}{box(165,155,150,30,"D: base + SFT (direct)")}
+    {arrow(80,135,80,155)}{arrow(285,35,285,155)}
+    {box(165,95,150,40,"Same SFT data and settings|60-prompt bilingual eval|AI judge, paired bootstrap",True)}
+    {arrow(155,170,165,170)}</svg>
+    <figcaption>Experimental design. Two CPT runs share a token budget and differ only in language mix. The selected CPT adapter and the untouched base receive identical SFT, and both are scored on the same prompts.</figcaption></figure>
     <h3>From the original collection to model inputs</h3>
     <p>Our Assignment 1 data card records 776,819 Urdu documents from Express News, Wikisource, Wikipedia, FineWeb-2 [6] and CC-100 [7]. We preserved the original document splits and re-encoded selected text with Qwen’s tokenizer. English replay came from four shards of the November 2023 Wikipedia snapshot [5].</p>
     {mix}
     <small>Each training run uses a subset of the pool. Counts include document separators. Express News text remains restricted to course use.</small>
+    {removed}
     <h3>Contamination controls</h3>
     <p>We reserved evaluation text before sampling training documents. NFC normalization, markup removal, script checks and repeated-template filtering reduced noise. A shared-word screen rejected {stats["ur_train"]["overlap"]:,} Urdu training candidates. It can miss paraphrases and reject unrelated articles with common boilerplate.</p>
+    <p>Table II shows where documents were removed. Urdu needed far more cleaning than English: {sum(stats["ur_train"].get(k,0) for k in ("filtered","template","overlap")):,} Urdu training candidates were dropped against {sum(stats["en_train"].get(k,0) for k in ("filtered","template","overlap")):,} English ones, mostly through the quality filter and the overlap screen. The repeated-template filter removed only Urdu documents.</p>
     <p>We drew instructions from large-traversaal/urdu-instruct [4] and databricks/databricks-dolly-15k [3]. We retained 4,000 general training pairs and added 270 conversations in English, Urdu and Roman Urdu. Of 227 validation rows, 27 were conversations. The new examples include assistant-authored material and translated variants.</p>"""
 
     training = table(["Run","Parent","Input tokens","Updates","Peak LR","Final dev loss"],
@@ -167,7 +218,7 @@ def pages():
     {training}
     <p>D started from the untouched base. F merged the selected CPT adapter first. Both used fresh LoRA adapters, one pass over the same 4,270 examples and the Instruct template. Updates included all three conversation groups. Only the last reply and the base stop token contributed to SFT loss. We reused the verified V3 CPT runs with identical token streams.</p>
     <figure class="fig">{cpt_fig}<figcaption>CPT training (blue) and validation (orange) cross-entropy by optimizer step. Validation uses short samples from both languages.</figcaption></figure>
-    <figure class="fig">{sft_fig}<figcaption>SFT training (blue) and validation (orange) cross-entropy by optimizer step. Validation uses answer tokens, so these losses are not directly comparable with Fig. 1.</figcaption></figure>
+    <figure class="fig">{sft_fig}<figcaption>SFT training (blue) and validation (orange) cross-entropy by optimizer step. Validation uses answer tokens, so these losses are not directly comparable with Fig. 2.</figcaption></figure>
     <h3>Compute and optimization</h3>
     {hyper}
     <p>We used Hugging Face Transformers [11] and PEFT [12]. Rank-16 LoRA [2] adapted attention and MLP projections (α 32, dropout 0.05). AdamW [8] used 3% linear warmup, cosine decay and gradient clipping at 1.0. Sequences were capped at 1,024 tokens, with approximately 16,384 input tokens per update and seed 42.</p>
@@ -186,6 +237,7 @@ def pages():
     <h3>Perplexity on fixed held-out samples</h3>{ptable}
     <small>We summed negative log probabilities over all scored next tokens, divided by the scored token count and exponentiated. Every model used the same non-overlapping windows. Compare models within a language because tokenization differs across scripts.</small>
     <aside><b>{trade}</b> Moving ten percentage points of the training budget from English to Urdu changed Urdu test perplexity by {ur:+.2%} and English by {en:+.2%} relative to C70.</aside>
+    <figure class="fig">{grouped(("Urdu test","English test"), [names[r] for r in names], [[ppl[r]["test"][l] for l in ("ur","en")] for r in names], 20, (0,5,10,15,20), legend_cols=3)}<figcaption>Held-out test perplexity by checkpoint (lower is better). Relative to the base, {winner} changed Urdu test perplexity by {diff(winner,"base","ur"):+.0%} and English by {diff(winner,"base","en"):+.0%}.</figcaption></figure>
     <h3>Which checkpoint advanced?</h3>
     <p>We allowed an English validation increase of at most 5% over base, giving a cutoff of {1.05*ppl["base"]["val"]["en"]:.3f}. {rule} <b>{winner}</b>. Only validation metrics entered this choice.</p>
     <p>Against the untouched base, {winner} changed Urdu test perplexity by {diff(winner,"base","ur"):+.2%} and English by {diff(winner,"base","en"):+.2%}. The subsequent SFT stage changed the same metrics by {diff("F",winner,"ur"):+.2%} and {diff("F",winner,"en"):+.2%}, respectively, relative to {winner}.</p>
@@ -193,20 +245,50 @@ def pages():
     <p>These runs isolate a budget trade-off between 70% and 80% Urdu. More Urdu exposure necessarily removes some English examples. Two ratios and one seed cannot establish an optimal mixture, separate both effects or resolve differences due to initialization.</p>"""
 
     order = ("base","instruct","D","F")
+    fs = {r["id"]:r["score"] for r in scores if r["run"]=="F"}
+    ds = {r["id"]:r["score"] for r in scores if r["run"]=="D"}
+    def wtl(ids):
+        return [sum(fs[i]>ds[i] for i in ids), sum(fs[i]==ds[i] for i in ids), sum(fs[i]<ds[i] for i in ids)]
+    tasks = {"QA":"qa","Summary":"summary","Translation":"translation"}
+    wins = table(["Task","F better","Tie","D better","Mean F \u2212 D"],
+        [[name]+wtl([i for i in fs if f"-{t}-" in i])+[f'{results["F"][t]["score"]-results["D"][t]["score"]:+.2f}'] for name,t in tasks.items()]
+        +[["All"]+wtl(list(fs))+[f'{delta:+.2f}']], "Paired outcomes, F versus D (60 prompts)")
+    gaps = [round((fs[i]-ds[i])*3) for i in fs]
+    lo_b, hi_b = min(gaps), max(gaps)
+    counts = [gaps.count(b) for b in range(lo_b, hi_b+1)]
+    def histogram():
+        top = max(counts)
+        bw = 280/len(counts)
+        svg = '<svg class="hist" viewBox="0 0 320 130">'
+        for t in range(0, top+1, 10):
+            y = 105 - t/top*90
+            svg += f'<path d="M26 {y:.1f}H316" stroke="#ddd"/><text x="22" y="{y+3.5:.1f}" text-anchor="end">{t}</text>'
+        for k,c in enumerate(counts):
+            h = c/top*90
+            b = lo_b + k
+            svg += f'<rect x="{30+k*bw:.1f}" y="{105-h:.1f}" width="{bw-2:.1f}" height="{h:.1f}" fill="{"#000" if b>0 else "#bfbfbf" if b<0 else "#fff"}" stroke="#000" stroke-width=".4"/>'
+            if b % 3 == 0:
+                svg += f'<text x="{30+k*bw+bw/2:.1f}" y="118" text-anchor="middle">{(f"{b/3:+g}" if b else "0")}</text>'
+        return svg + '<text x="171" y="129" text-anchor="middle">Per-prompt score difference, F \u2212 D</text></svg>'
+    copied = {r:sum(x["copied"] for x in scores if x["run"]==r and x["task"]=="summary") for r in order}
     by_task = table(["Checkpoint","All","Urdu","English","QA","Summary","Translation"],
                     [[names[r]]+[f'{results[r][g]["score"]:.2f}' for g in ("all","ur","en","qa","summary","translation")] for r in order], "Mean judge scores (1 to 5)")
-    dimensions = table(["Checkpoint","Correctness","Instruction","Language","Script match","At cap"],
+    dimensions = table(["Checkpoint","Correct.","Instr.","Lang.","Script match","At cap","Copied"],
                        [[names[r]]+[f'{m[k]:.2f}' for k in ("correctness","instruction","language")]+
-                        [f'{m["target_accuracy"]:.1%} / {m["target_n"]}' if m["target_n"] else "—",m["truncated"]]
+                        [f'{m["target_accuracy"]:.1%} / {m["target_n"]}' if m["target_n"] else "—",m["truncated"],f"{copied[r]}/20"]
                         for r in order for m in [results[r]["all"]]], "Rating dimensions and output checks")
     yield "EXPERIMENT 02", "Experiment 2: CPT and Instruction Following", f"""
     <p>We wrote 60 prompts, ten per input language for each task. Translation required a response in the other language. Four models generated 240 answers using greedy decoding. The base received completion prompts and the assistants used chat formatting.</p>
     <h3>Mean judge scores · 1 to 5</h3>{by_task}
     <small>Each answer receives the mean of three equally weighted ratings. Language columns group prompts by input language. Task columns pool the two languages.</small>
     <aside><b>F minus D · {delta:+.3f} points</b> &nbsp; / &nbsp; 95% paired interval [{lo:+.3f}, {hi:+.3f}]<br>{verdict} We resampled the 60 prompt-level differences 10,000 times [10]. The interval does not include uncertainty across training seeds.</aside>
+    {wins}
+    <figure class="fig">{histogram()}<figcaption>Distribution of the 60 paired score differences. Black bars favor F, grey bars favor D and the white bar marks ties. Most prompts tie, and the wins roughly cancel.</figcaption></figure>
+    <p>The paired view in Table VII and Fig. 5 explains the null result. F and D tied on {wtl(list(fs))[1]} of 60 prompts. Of the rest, F won {wtl(list(fs))[0]} and D won {wtl(list(fs))[2]}. Wins on QA were evenly split, so the small overall difference comes from summaries and translation in opposite directions.</p>
     <figure class="fig">{bars()}<figcaption>Mean judge score (1 to 5) by input language and task for the four evaluated checkpoints.</figcaption></figure>
     <h3>Rating dimensions and output checks</h3>{dimensions}
-    <small>Script match shows the share and denominator of scorable answers whose majority script matched the target. Script alone cannot distinguish Urdu from Persian. The last column counts answers that reached the output limit.</small>
+    <small>Script match shows the share and denominator of scorable answers whose majority script matched the target. Script alone cannot distinguish Urdu from Persian. At cap counts answers that reached the output limit. Copied counts summaries that reproduced the source text.</small>
+    <p>Two failure modes separate the checkpoints more clearly than the mean score. The base model ran to the output limit on {results["base"]["all"]["truncated"]} of 60 prompts, against {results["F"]["all"]["truncated"]} for F, so SFT mainly taught the models when to stop. Both SFT models, however, copied {copied["D"]} and {copied["F"]} of 20 summary sources, which the judge partly rewarded because copied text overlaps with the reference.</p>
     <h3>How we evaluated answers</h3>
     <p>{escape(judge["judge"])} scored anonymized candidates against references [9]. It ranked the good answer above the flawed answer in {len(judge["checks"])} calibration comparisons. These checks cover only simple contrasts. Shared model ancestry may favor similar response styles, so the scores should be treated as automated estimates.</p>
     <p>F scored {results["F"]["all"]["score"]-results["instruct"]["all"]["score"]:+.2f} points relative to the official Instruct baseline. Its training history differs, so the controlled estimate of CPT’s effect remains F minus D.</p>"""
@@ -231,6 +313,7 @@ def pages():
         {fields}<small>{issue}Correctness {row["correctness"]}/5 · Instruction {row["instruction"]}/5 · Language {row["language"]}/5</small></article>"""
     weak = min(("qa","summary","translation"),key=lambda t:results["F"][t]["score"])
     search = load("refinement/winner.json")
+    passes = load("recovery/selection.json")["counts"]
     checks = load("recovery/checks.json")
     demo_ppl = load("demo-results/F_ppl.json")
     demo_scores = load("demo-results/summary.json") if search["epoch"] else results["F"]["all"]
@@ -243,6 +326,7 @@ def pages():
     {example("en", True)}{example("ur", True)}
     <h3>What changed in the live demo?</h3>
     <p>F scored {results["F"][weak]["score"]:.2f} on {weak}, its weakest task, and copied {copied}/20 summary sources. A separate AI review found that 0/20 translations preserved the core meaning, even when the script matched. Continuing F on 570 examples improved lexical overlap through epoch {search["epoch"]} but still failed a simple greeting. We then used 819 generated examples plus 300 replay items per pass. An AI assistant reviewed 12 development replies for meaning and script. Scores rose from 4 to 7 to 8 before falling to 7. We locked pass two.</p>
+    <figure class="fig">{grouped(("Initial","Pass 1","Pass 2","Pass 3"), ("Urdu","Roman Urdu","English"), [[c[i] for c in passes] for i in range(3)], 4, (0,1,2,3,4), height=120, legend_cols=3)}<figcaption>Development replies judged correct (out of four per language) for each demo training pass. English was already strong. The gains came from Urdu and Roman Urdu, and Urdu fell again after pass two.</figcaption></figure>
     <p>Asked <bdi dir="auto">{escape(checks[12]["turns"][0])}</bdi>, it replied <bdi dir="auto">{excerpt(checks[12]["actual"])}</bdi>. It passed 7/12 fresh checks (Urdu 2/4, Roman Urdu 2/4, English 3/4). It still mistook a question about a dozen for a request to ask a question.</p>
     <p>The demo scored {demo_scores["score"]:.2f}/5 on the same 60 prompts. Urdu validation perplexity rose from {ppl["F"]["val"]["ur"]:.2f} to {demo_ppl["val"]["ur"]:.2f}. We kept F for the controlled comparison. Familiar templates limit generalization and the review lacks an independent bilingual grader.</p>
     <h2>Conclusion</h2>

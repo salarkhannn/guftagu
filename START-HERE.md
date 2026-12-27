@@ -1,6 +1,6 @@
 # Guftagu · Course submission
 
-The four-page IEEE-format **Report.pdf** contains the two required experiments. The scripts and Colab notebook are in this directory. **README.md** covers installation, private input files and training. **PRESENTATION.md** gives a four-minute walkthrough.
+The five-page IEEE-format **Report.pdf** contains the two required experiments. The scripts and Colab notebook are in this directory. **README.md** covers installation, private input files and training. **PRESENTATION.md** gives a four-minute walkthrough.
 
 ## Live demonstration
 
