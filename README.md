@@ -61,7 +61,7 @@ python demo_ppl.py
 python release_eval.py judge
 ```
 
-For the five-page report, use the release directory with its measured results, evidence and refinement folders. Run `python report.py` with Google Chrome installed. The renderer checks page overflow.
+For the four-page IEEE-format report, use the release directory with its measured results, evidence and refinement folders. Run `python report.py` with Google Chrome installed. The renderer checks that the report stays within 4 to 6 pages.
 
 ## Data and scoring
 
