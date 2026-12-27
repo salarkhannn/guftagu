@@ -1,0 +1,24 @@
+dev	ur	سلام دوست، طبیعت ٹھیک ہے؟	اپنی خیریت بتائیں
+dev	ur	صبح بخیر! آج کیسا لگ رہا ہے؟	سلام اور خیریت
+dev	ur	مجھے ایک بات پوچھنی ہے، اجازت ہے؟	سوال کی دعوت
+dev	ur	ندا کی عمر نو سال ہے۔ ندا کتنے سال کی ہے؟	نو
+dev	roman	Aoa, aap ka haal kaisa hai?	Positive answer about well-being in Roman Urdu
+dev	roman	Salam bhai, theek ho na?	Return greeting and answer in Roman Urdu
+dev	roman	Kya main kuch pooch sakti hun?	Invite question in Roman Urdu
+dev	roman	Farah ki umar das saal hai. Farah kitne saal ki hai?	Das
+dev	en	Hi friend, how are things?	Relevant response to greeting
+dev	en	Good morning, all well with you?	Greet and respond
+dev	en	May I ask about something?	Invite question
+dev	en	Leah is eight years old. How old is Leah?	Eight
+test	ur	آداب جناب، آپ کا کیا حال ہے؟	خیریت بتائیں
+test	ur	اسلام علیکم! آپ ٹھیک تو ہیں؟	سلام کا جواب اور خیریت
+test	ur	آپ سے ایک سوال کر لوں؟	سوال کی دعوت
+test	ur	زین کی عمر بارہ سال ہے۔ زین کتنے برس کا ہے؟	بارہ
+test	roman	Assalamualaikum ji, kaise mizaj hain?	Return greeting and state well-being in Roman Urdu
+test	roman	Hey dost, sab khair hai na?	Relevant reply in Roman Urdu
+test	roman	Aik sawal kar loon ap se?	Invite question in Roman Urdu
+test	roman	Hina ki umar saat saal hai. Hina kitnay baras ki hai?	Saat
+test	en	Hey there, how have things been lately?	Relevant reply
+test	en	Afternoon! Are you doing okay?	Greet and respond
+test	en	Is it okay to ask you a question now?	Invite question
+test	en	Nina is twelve years old. What is Nina's age?	Twelve

@@ -1,0 +1,7 @@
+.venv/
+private/
+prepared/
+models/
+__pycache__/
+.ruff_cache/
+.env

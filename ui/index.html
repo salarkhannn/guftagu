@@ -1,0 +1,105 @@
+<div id="app-shell">
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+    <symbol id="panel" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M10 4v16"/></symbol>
+    <symbol id="trash" viewBox="0 0 24 24"><path d="M3 6h18m-12 0V3h6v3M5 6l1 15h12l1-15M10 10v7m4-7v7"/></symbol>
+  </defs></svg>
+  <button id="shade" aria-label="Dismiss sidebar" tabindex="-1"></button>
+  <aside aria-label="Chat history">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true" width="35" height="35">
+        <path fill="var(--accent)" d="M3 35V19Q3 11 20 1Q37 11 37 19V23Q37 34 24 34H13L3 39Z"/>
+        <path fill="var(--rail)" d="M10 26V20Q10 15 20 9Q30 15 30 20V26L25 23V20Q25 17 20 14Q15 17 15 20V23Z"/>
+        <circle fill="#ffd170" cx="20" cy="26" r="2.6"/>
+      </svg>
+      Guftagu
+      <button class="icon" id="close-sidebar" aria-label="Close sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#panel"/></svg></button>
+    </div>
+    <button id="new-chat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>New chat</button>
+    <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="Search chats" aria-label="Search chats"></label>
+    <h2>Recents</h2>
+    <nav id="threads" aria-label="Saved chats"></nav>
+    <div class="privacy">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></svg>
+      <div>Local AI<small>Chats saved in this browser</small></div>
+    </div>
+  </aside>
+  <main>
+    <header>
+      <button class="icon" id="open-sidebar" aria-label="Open sidebar"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#panel"/></svg></button>
+      <span id="title" dir="auto"></span>
+      <button class="icon" id="theme" aria-label="Toggle dark mode" aria-pressed="false">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A9 9 0 0 1 10 3.5 9 9 0 1 0 20.5 14Z"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg>
+      </button>
+    </header>
+    <svg class="skyline" aria-hidden="true" viewBox="0 0 1440 260" preserveAspectRatio="xMaxYMax slice" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+      <defs>
+        <g id="spire" fill="var(--page)">
+          <path d="M-13 0l6-134H7L13 0M-8-134l-3-6h22l-3 6zM-10-96l-2-4h24l-2 4zM-11-53l-3-5h28l-3 5z"/>
+          <path d="M-7-140v-12H7v12M-3-140v-12m6 12v-12m-13 0h20q-1-9-10-14-9 5-10 14zm10-14v-10M-3-132l-1 31m8 0-1-31M-4-94l-1 34m10 0-1-34M-5-50L-6 0M5-50L6 0"/>
+        </g>
+        <g id="cupola" fill="var(--page)">
+          <path d="M-39-2C-67-45-8-53 0-76C8-53 67-45 39-2Z"/>
+          <path d="M-30-2Q-50-33 0-74Q50-33 30-2M-14-2Q-26-40 0-74Q26-40 14-2M0-74V-94M-16-57q6 0 10-4l6 7 6-7q4 4 10 4M-43-3h86v5h-86z"/>
+          <circle cy="-80" r="3"/>
+        </g>
+        <g id="window">
+          <path d="M-9 0v-30H9V0M-6 0v-16q0-5 6-9 6 4 6 9V0"/>
+        </g>
+        <g id="arcade" fill="var(--page)">
+          <path d="M0 0v-48h115V0M0-44h115M0-37h115"/>
+          <use href="#window" x="13"/><use href="#window" x="35"/><use href="#window" x="57"/><use href="#window" x="79"/><use href="#window" x="101"/>
+        </g>
+        <g id="badshahi">
+          <use href="#spire" transform="translate(-113 -21) scale(.72)"/><use href="#spire" transform="translate(113 -21) scale(.72)"/>
+          <use href="#cupola" transform="translate(-91 -49) scale(.77)"/><use href="#cupola" transform="translate(91 -49) scale(.77)"/>
+          <use href="#cupola" y="-83"/>
+          <use href="#arcade" x="-151"/><use href="#arcade" x="36"/>
+          <path fill="var(--page)" d="M-48 0v-81h96V0M-48-76h96M-41 0v-70h82V0M-34 0v-32q0-17 34-32 34 15 34 32V0M-29 0v-31q0-15 29-28 29 13 29 28V0M-12 0v-20q0-8 12-15 12 7 12 15V0M-47-81v-11m94 11v-11"/>
+          <use href="#spire" x="-151"/><use href="#spire" x="151"/>
+        </g>
+        <g id="town" fill="var(--page)">
+          <path d="M0 0v-29h23v-15h18v-8h23v24h12v-42h12v-9h28v9h9v33h22v-15h19v18h19v-10h15V0M0-25h23m18-23h23m12-17h49m-49 5h49m-41 9h6v10h-6zm13 0h6v10h-6zm13 0h6v10h-6zm37 4h19M86-79h32"/>
+        </g>
+        <path id="trees" fill="var(--page)" d="M0 0q0-22 24-20 0-13 15-15 6-20 28-13 12-2 20 17 12-10 23-4 4-18 25-13 5-22 27-18 16-10 33 9 12 0 14 16 21-6 26 13 15-7 24 4 19 0 22 24"/>
+        <path id="swallow" d="M-12-4Q-4-4 0 2Q3-6 13-7" stroke-width="1.8"/>
+      </defs>
+      <g opacity=".45">
+        <path d="M0 77q110 8 190 49t164 0q87-15 168 36t198 0q120-48 224-31t260-6q110-53 236-66V260H0Z" fill="currentColor" fill-opacity=".09"/>
+        <path d="M0 118q139 3 240 50t244 3q98-27 220 12t261-4q89-44 190-11t285-74"/>
+        <path d="M57 68h80q8-14 25-9 9-33 44-16 18-2 25 16h56m-136 9h65M397 123h111q8-17 29-11 13-40 56-21 25-4 38 23h70m-144 9h92m50-9h25M1207 77h45q11-15 25-9 23-36 56-6h45m-61 14h97"/>
+        <use href="#town" x="-25" y="244"/><use href="#town" x="183" y="258"/><use href="#town" x="386" y="234"/><use href="#town" x="572" y="255"/><use href="#town" x="742" y="235"/><use href="#town" x="1155" y="252"/><use href="#town" x="1337" y="226"/>
+      </g>
+      <g transform="translate(336 257)" fill="var(--page)">
+        <path d="M-54 0l34-29 14-87v-59l6-34 6 34v59l14 87L54 0M0-209v-23M-11-175h22v5h-22zM-12-158h24l-4 6H-8zM-10-143h20l-4 5H-6zM-3-116l-9 87L-32 0M3-116l9 87L32 0M0-116V0M-23-29h46M-34-20h68M-43-11h86"/>
+      </g>
+      <use href="#badshahi" x="1036" y="264"/>
+      <use href="#swallow" x="738" y="72"/><use href="#swallow" x="779" y="51"/><use href="#swallow" x="800" y="81"/>
+      <use href="#swallow" x="1230" y="116"/><use href="#swallow" x="1254" y="100"/>
+      <use href="#trees" x="-90" y="254"/><use href="#trees" x="50" y="283"/><use href="#trees" x="376" y="277"/><use href="#trees" x="633" y="262"/><use href="#trees" x="1178" y="275"/><use href="#trees" x="1286" y="241"/>
+    </svg>
+    <div id="welcome">
+      <h1 lang="ur" dir="rtl">گفتگو</h1>
+    </div>
+    <div id="conversation" role="log" aria-label="Conversation"></div>
+    <div id="compose">
+      <div id="warning" role="alert" hidden>Storage unavailable. Changes are only in this tab.</div>
+      <form id="composer">
+        <textarea aria-label="Message Guftagu" placeholder="Ask in English or Urdu…" rows="2" dir="auto" maxlength="5000"></textarea>
+        <div class="toolbar">
+          <span class="model" title="{{checkpoint}}">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5zM3 12l9 5 9-5M3 16l9 5 9-5"/></svg>
+            Qwen2.5 0.5B<small>{{checkpoint}}</small>
+          </span>
+          <button type="submit" disabled aria-label="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></button>
+        </div>
+      </form>
+      <div id="examples" aria-label="Example prompts">
+        <button data-example="پانی کے تین فائدے بتائیں۔"><svg viewBox="0 0 24 24"><path d="M13 20h-2l-7 2 1-5A9 9 0 1 1 13 20ZM8 10h8m-8 4h5"/></svg>Ask in Urdu</button>
+        <button data-example="Translate to Urdu: The moon is shining above the river."><svg viewBox="0 0 24 24"><path d="M2 6h12M8 3v3m4 0C11 12 7 16 3 18m2-9q2 5 7 7m0 5 5-12 5 12m-8-4h6"/></svg>Translate</button>
+        <button data-example="Summarize in one sentence: Plants absorb sunlight through their leaves. They use this energy to turn water and carbon dioxide into sugar. This process also releases oxygen."><svg viewBox="0 0 24 24"><path d="M4 5h16M4 10h12M4 15h16M4 20h8"/></svg>Summarize</button>
+      </div>
+    </div>
+    <footer>Guftagu can make mistakes. Check important answers.</footer>
+  </main>
+</div>

@@ -1,0 +1,67 @@
+{
+  "seed": 42,
+  "sources": [
+    "wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.en",
+    "large-traversaal/urdu-instruct/resolve/ef3bd1c37d13702335f57801d459f8c3818152c7/data/train-00000-of-00001.parquet",
+    "databricks/databricks-dolly-15k/resolve/bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a/databricks-dolly-15k.jsonl"
+  ],
+  "stats": {
+    "ur_test": {
+      "filtered": 24,
+      "template": 5,
+      "overlap": 4,
+      "tokens": 50121,
+      "documents": 65
+    },
+    "ur_val": {
+      "filtered": 22,
+      "overlap": 12,
+      "template": 4,
+      "tokens": 53504,
+      "documents": 53
+    },
+    "en_test": {
+      "filtered": 1,
+      "tokens": 50178,
+      "documents": 51
+    },
+    "en_val": {
+      "filtered": 1,
+      "overlap": 6,
+      "tokens": 50391,
+      "documents": 82
+    },
+    "ur_train": {
+      "filtered": 1654,
+      "template": 400,
+      "overlap": 1255,
+      "tokens": 4406127,
+      "documents": 3604
+    },
+    "en_train": {
+      "overlap": 389,
+      "filtered": 74,
+      "tokens": 1653435,
+      "documents": 1955
+    }
+  },
+  "sha256": {
+    "prepared/en_test.npy": "d53047ce5de2a761bac0bf260feef71e89b437613b7bf4973e99ec92614ebd6a",
+    "prepared/en_train.npy": "86aebab891cefc94f27ca8633f15e65d28d8e1d2359663b55f321258dae08164",
+    "prepared/en_val.npy": "8a1bb9a9394ebaaee62b2e8fb838d40f10719a28695822f1412a710273b6c18c",
+    "prepared/ur_test.npy": "8434a91443a1f6ee092dc1fc4aa69e8b5c8ba038fcbca884b9a43e3c5ea6c5b6",
+    "prepared/ur_train.npy": "73adb6d43b6fc51e5dd9169929479c7c0290dec83b0d53e8f679af8d3d67900e",
+    "prepared/ur_val.npy": "c284506982784fc3e1100807f083f531551b6a6d94bb3187e6ef26ebc3c52094",
+    "prepared/en_test.jsonl": "364cd141e4927c72cf4a4e99a45ee7a2879ec42a40b3749fd50364f870fc2cab",
+    "prepared/en_train.jsonl": "22cffacb87d5340c141db1c9283efe8037a15ade42f7d3591858844b5dd915b9",
+    "prepared/en_val.jsonl": "240295d0abe9310e8b7fdfc11aae24ff8176892245d919296a379912d00ddfa6",
+    "prepared/sft_train.jsonl": "b193e0d77cc48c6b1b5638db20e74cfaa1cdb3f915832d8c0f17ec2af9c444aa",
+    "prepared/sft_val.jsonl": "c2dae265cf8e4ffd0f7b13304b5514e2acfefab0e98522cbb3335212e83f3e13",
+    "prepared/ur_test.jsonl": "2b8d7fe2e2041e51ebc7a89c8a42608398b208453e7cd56854eba0829f9c3cf4",
+    "prepared/ur_train.jsonl": "0dfcd50b14692c27a0d819d1807b17cecb1b031ffd0e33417fc2461f3e1762ca",
+    "prepared/ur_val.jsonl": "c20bcc37ef761b69bdb0f0f5ff96e17ad53a4bb717849b1e7ddb121789f85c95",
+    "prompts.jsonl": "d56c440ba1a93a50318350ed49d488bf94a04fb5dad7952b051c906ed2f58c3f",
+    "conversations.tsv": "52a4c11caab9e9577d081b2bc952e89c968ed40a5fbd2f9fa52a58e8f75c5a67",
+    "models/base/tokenizer.json": "c0382117ea329cdf097041132f6d735924b697924d6f6fc3945713e96ce87539"
+  }
+}

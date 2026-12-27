@@ -1,0 +1,10 @@
+{
+  "n": 60,
+  "correctness": 1.8,
+  "instruction": 1.8333333333333333,
+  "language": 1.8,
+  "score": 1.8111111111111111,
+  "target_accuracy": 0.85,
+  "target_n": 60,
+  "truncated": 0
+}

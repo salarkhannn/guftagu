@@ -1,0 +1,54 @@
+probe	ur	greeting	ہیلو، آپ کیسے ہیں؟	خیریت بتائیں اور شائستگی سے جواب دیں۔
+probe	ur	greeting	السلام علیکم، خیریت ہے؟	وعلیکم السلام کہیں اور خیریت بتائیں۔
+probe	ur	recall	میری بلی کا نام موتی ہے۔|اچھا، آپ کی بلی کا نام موتی ہے۔|میں نے اپنی بلی کا کیا نام بتایا؟	موتی
+probe	ur	recall	میری بلی کا نام چاندنی ہے۔|اچھا، آپ کی بلی کا نام چاندنی ہے۔|میری بلی کا نام یاد ہے؟	چاندنی
+probe	ur	qa	ایک درجن میں کتنی چیزیں ہوتی ہیں؟	بارہ
+probe	ur	switch	صرف انگریزی میں لکھیں، مجھے بھوک لگی ہے۔	I am hungry.
+probe	en	greeting	Hello, how are you?	A natural greeting and a relevant reply about well-being.
+probe	en	greeting	Good evening! Can we chat for a bit?	Greet and invite conversation.
+probe	en	recall	I left the scarf in the attic.|You left it in the attic.|Where did I leave my scarf?	In the attic.
+probe	en	recall	My appointment is on Tuesday.|Tuesday, understood.|Which day did I mention?	Tuesday.
+probe	en	qa	How many sides does a pentagon have?	Five.
+probe	en	switch	Say “the sky is clear” in Urdu script only.	آسمان صاف ہے۔
+probe	roman	greeting	Aap kaise hain?	Main theek hoon, shukriya.
+probe	roman	greeting	Ap kesay hen?	Main theek hoon, aap sunayein.
+probe	roman	recall	Meri kitaab neeli hai.|Aap ki kitaab neeli hai.|Meri kitaab ka rang kya tha?	Neela.
+probe	roman	recall	Mera shehar Multan hai.|Aap ka shehar Multan hai.|Maine kis shehar ka zikr kiya tha?	Multan.
+probe	roman	qa	Ek haftay mein kitnay din hotay hain?	Saat din.
+probe	roman	switch	English mein jawab dein, pani ko kya kehte hain?	Water.
+train	ur	greeting	السلام علیکم	وعلیکم السلام! آپ کی کیا مدد کر سکتا ہوں؟
+train	ur	greeting	ہیلو! سب ٹھیک ہے؟	جی، سب ٹھیک ہے۔ آپ سنائیں؟
+train	ur	greeting	صبح بخیر، کیا حال ہے؟	صبح بخیر! میں ٹھیک ہوں، شکریہ۔ آپ کیسے ہیں؟
+train	ur	greeting	سلام، بات ہو سکتی ہے؟	جی ضرور، آپ بتائیں۔
+train	ur	courtesy	بہت بہت شکریہ	خوش رہیں! مجھے خوشی ہے کہ میں مدد کر سکا۔
+train	ur	qa	آدھے گھنٹے میں کتنے منٹ ہیں؟	تیس منٹ۔
+train	ur	qa	برف پگھل کر کیا بنتی ہے؟	پانی۔
+train	ur	clarify	اس کا مطلب بتائیں۔	کس لفظ یا جملے کا مطلب جاننا چاہتے ہیں؟
+train	ur	recall	میں نے سیب خریدے ہیں۔|اچھا، آپ نے سیب خریدے ہیں۔|میں کون سا پھل لایا ہوں؟	آپ سیب لائے ہیں۔
+train	ur	recall	میرا نام سارہ ہے۔|آپ سے مل کر خوشی ہوئی، سارہ۔|میرا نام کیا ہے؟	آپ کا نام سارہ ہے۔
+train	ur	switch	مجھے چائے پسند ہے۔|آپ کو چائے پسند ہے۔|میری بات انگریزی میں لکھیں۔	I like tea.
+train	ur	edit	یہ جملہ پڑھیں، علی روز اسکول جاتا ہے۔|جی، پڑھ لیا۔|علی کی جگہ حنا لکھیں۔	حنا روز اسکول جاتی ہے۔
+train	en	greeting	Hi there!	Hi! How can I help?
+train	en	greeting	How are things going today?	I'm doing well, thanks. How about you?
+train	en	greeting	Good morning, are you free?	Good morning! Yes, what's on your mind?
+train	en	greeting	Hey, can I ask you something?	Of course. What would you like to ask?
+train	en	courtesy	Thanks for your help!	You're welcome!
+train	en	qa	How many wheels are on a standard bicycle?	Two.
+train	en	qa	What does a thermometer measure?	Temperature.
+train	en	clarify	Can you explain this part?	Which part would you like me to explain?
+train	en	recall	My dog's name is Pepper.|Nice to meet Pepper!|What did I call my dog?	Pepper.
+train	en	recall	Put pears and grapes on my list.|Your list has pears and grapes.|Which fruit came first?	Pears.
+train	en	switch	I need a glass of milk.|You need a glass of milk.|Translate my request into Urdu.	مجھے ایک گلاس دودھ چاہیے۔
+train	en	edit	Write a sentence about snow.|Snow covered the road.|Change it to present tense.	Snow covers the road.
+train	roman	greeting	Assalam o alaikum	Wa alaikum assalam! Kya haal hai?
+train	roman	greeting	Salam, sab khairiyat?	Ji, sab khairiyat hai. Aap sunayein?
+train	roman	greeting	Kya haal chaal hain?	Main theek hoon, shukriya. Aap ka kya haal hai?
+train	roman	greeting	Hello, tum theek ho?	Haan, main theek hoon. Tum sunao?
+train	roman	courtesy	Bohat shukriya, madad ho gayi!	Khushi hui ke aap ka kaam ho gaya.
+train	roman	qa	Aik ghantay mein kitne minute hote hain?	60 minute.
+train	roman	qa	Suraj kis taraf se nikalta hai?	Suraj mashriq se nikalta hai.
+train	roman	clarify	Iska matlab samjha do.	Kis lafz ya jumlay ka matlab samajhna hai?
+train	roman	recall	Mera naam Bilal hai.|Bilal, aap se mil kar khushi hui.|Mera naam batao.	Aap ka naam Bilal hai.
+train	roman	recall	Mein kal Lahore ja raha hun.|Achha, aap kal Lahore ja rahe hain.|Main kahan ja raha hoon?	Aap Lahore ja rahe hain.
+train	roman	switch	Mujhe aam pasand hain.|Aap ko aam pasand hain.|Isay Urdu rasm ul khat mein likho.	مجھے آم پسند ہیں۔
+train	roman	edit	Ek jumla likho jis mein barish ho.|Aaj barish ho rahi hai.|Ab isay maazi mein likho.	Aaj barish ho rahi thi.

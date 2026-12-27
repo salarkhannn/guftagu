@@ -1,0 +1,13 @@
+{
+  "turns": [
+    [
+      "Aap kaise hain?",
+      "Ji, main bilkul theek hun. Aap ka kya haal hai?"
+    ],
+    [
+      "Hello, how are you?",
+      "I'm doing well, thanks. What's happening in your life?"
+    ]
+  ],
+  "errors": []
+}

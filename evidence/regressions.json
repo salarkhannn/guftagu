@@ -1,0 +1,37 @@
+{
+  "turns": [
+    [
+      "Pakistan ka darul hukumat kya hai?",
+      "Pakistan ka darul hukumat hai. Aap kya hukum mein kya baat hai?"
+    ],
+    [
+      "Mujhe pani chahiye. Is jumlay ka English mein tarjuma karo.",
+      "Kis lafzr, aap kis jumlay ka English mein tarikha."
+    ],
+    [
+      "Agar mere paas teen aam hain aur main aik kha loon to kitne bachenge?",
+      "Main aik kha loon dekho aur main batao bhej do."
+    ],
+    [
+      "Aap kaise hain? Roman Urdu mein jawab dein.",
+      "Haan zaroor, main sun raha hoon."
+    ],
+    [
+      "سلام، کیا حال ہے؟",
+      "وعلیکم السلام! جی، میں خیریت سے ہوں۔ آپ کا کیا حال ہے؟"
+    ],
+    [
+      "آپ کا کیا حال ہے؟",
+      "میں ٹھیک ہوں، شکریہ! آپ سنائیں؟"
+    ],
+    [
+      "Aap ka kia haal hai?",
+      "Haal, shukriya. Aap kaise hain?"
+    ],
+    [
+      "Hi, how are you?",
+      "I'm doing well, thanks. How about you?"
+    ]
+  ],
+  "errors": []
+}

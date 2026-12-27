@@ -1,0 +1,11 @@
+{
+  "judge": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "rubric": {
+    "correctness": "Accuracy and completeness of meaning relative to the reference. Accept valid paraphrases.",
+    "instruction": "Compliance with the requested task, constraints and format. Unrelated continuations count against this.",
+    "language": "Fluent, coherent use of the requested output language. Allow names and necessary terms. Wrong language scores 1."
+  },
+  "code": "4e7bf671c5fe3088d2d9722a714ee63719af1bee323ba10f146891a4eab58750",
+  "inputs": "da9c896ae544096ee081597adc1a1934c35341ba127bba71c3ee14fce1e0e9ea"
+}

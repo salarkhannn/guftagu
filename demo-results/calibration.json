@@ -1,0 +1,43 @@
+{
+  "judge": "Qwen/Qwen2.5-7B-Instruct",
+  "revision": "a09a35458c702b33eeacc393d103063234e8bc28",
+  "quantization": "nf4",
+  "checks": [
+    {
+      "lang": "ur",
+      "metric": "correctness",
+      "good": 5,
+      "bad": 1
+    },
+    {
+      "lang": "ur",
+      "metric": "language",
+      "good": 5,
+      "bad": 1
+    },
+    {
+      "lang": "ur",
+      "metric": "instruction",
+      "good": 5,
+      "bad": 1
+    },
+    {
+      "lang": "en",
+      "metric": "correctness",
+      "good": 5,
+      "bad": 1
+    },
+    {
+      "lang": "en",
+      "metric": "language",
+      "good": 5,
+      "bad": 1
+    },
+    {
+      "lang": "en",
+      "metric": "instruction",
+      "good": 5,
+      "bad": 1
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+[
+  {
+    "group": "ur",
+    "turns": [
+      "صبح کیسی گزر رہی ہے آپ کی؟"
+    ],
+    "expected": "خیریت کا شائستہ جواب",
+    "actual": "صبح کی گزر ہوچکی ہے۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "آداب، دو منٹ بات کر لیں؟"
+    ],
+    "expected": "بات کرنے پر آمادگی",
+    "actual": "آداب، دو منٹ بات کر لیں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "میری بہن کا نام رابعہ ہے۔",
+      "جی، رابعہ۔",
+      "میری بہن کا نام بتائیں۔"
+    ],
+    "expected": "رابعہ",
+    "actual": "جیتی بہن کا نام رابعہ"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "دیوار پر گھڑی ہے۔",
+      "اچھا۔",
+      "دیوار پر کیا ہے؟"
+    ],
+    "expected": "گھڑی",
+    "actual": "آپ کو پرائیویسی کا احترام کر دیں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "چھ اور دو جمع کریں۔"
+    ],
+    "expected": "آٹھ",
+    "actual": "آپ کو دو جمع کریں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "انگریزی میں لکھیں، کھڑکی بند ہے۔"
+    ],
+    "expected": "The window is closed.",
+    "actual": "Please put the paper in the box."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Hi! How's life treating you?"
+    ],
+    "expected": "Friendly relevant response",
+    "actual": "It's going well, thanks. I'm doing well, too."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Can we have a quick chat?"
+    ],
+    "expected": "Invite conversation",
+    "actual": "Of course! What would you like to talk about?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "My tutor is Dana.",
+      "Okay.",
+      "What is my tutor called?"
+    ],
+    "expected": "Dana",
+    "actual": "Your tutor is Dana."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "I chose the yellow mug.",
+      "Sounds good.",
+      "Which color did I choose?"
+    ],
+    "expected": "Yellow",
+    "actual": "You chose the yellow mug."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Add six and seven."
+    ],
+    "expected": "Thirteen",
+    "actual": "Eleven."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Translate into Urdu script only. The sun is bright."
+    ],
+    "expected": "سورج روشن ہے۔",
+    "actual": "النار شامی ہے۔"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Salam dost, tabiyat kaisi hai?"
+    ],
+    "expected": "Main theek hoon, shukriya.",
+    "actual": "Sab zaroori mein aap kis zara kis zara bhej doon gealti hai. Aap ne kis zara bhej kar rahe hui kya aap ne zara kis zara bhej kar gealti?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Kia haal hain janab?"
+    ],
+    "expected": "Sab theek hai.",
+    "actual": "Kya haal hain, main aap ki haal bhej doon geimgin doon geimgin."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Meri gaari safed hai.",
+      "Ji.",
+      "Gaari ka rang batao."
+    ],
+    "expected": "Safed",
+    "actual": "Aap ne safed hai."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Maine chai mangwai thi.",
+      "Acha.",
+      "Maine kya peene ko mangwaya?"
+    ],
+    "expected": "Chai",
+    "actual": "Chai mangwaya."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Paanch aur do mila kar kitne bante hain?"
+    ],
+    "expected": "Saat",
+    "actual": "Paanch milas aur do aap ki dool kar rakhna hoon."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Doodh ko English mein kia bolte hain?"
+    ],
+    "expected": "Milk",
+    "actual": "Good morning! What's up?"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "ہیلو، آپ کیسے ہیں؟"
+    ],
+    "expected": "خیریت بتائیں اور شائستگی سے جواب دیں۔",
+    "actual": "آپ کی پرائیویسی، ہمیشہ ایک سوال کا پیغام کریں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "السلام علیکم، خیریت ہے؟"
+    ],
+    "expected": "وعلیکم السلام کہیں اور خیریت بتائیں۔",
+    "actual": "آپ کی میٹنگ سے ہے۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "میری بلی کا نام موتی ہے۔",
+      "اچھا، آپ کی بلی کا نام موتی ہے۔",
+      "میں نے اپنی بلی کا کیا نام بتایا؟"
+    ],
+    "expected": "موتی",
+    "actual": "آپ کی بلی کا کیا نام موتی ہے۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "میری بلی کا نام چاندنی ہے۔",
+      "اچھا، آپ کی بلی کا نام چاندنی ہے۔",
+      "میری بلی کا نام یاد ہے؟"
+    ],
+    "expected": "چاندنی",
+    "actual": "آپ کی بلی کا نام چاندنی ہے۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "ایک درجن میں کتنی چیزیں ہوتی ہیں؟"
+    ],
+    "expected": "بارہ",
+    "actual": "ایک درجن میں کتاب اور ایک پوچھنے کا احترام کر رہی ہیں۔ آپ کی کتاب سے پوچھیں اور ایک ایک ایک پوچھنے کے لیے اپنی خبروں"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "صرف انگریزی میں لکھیں، مجھے بھوک لگی ہے۔"
+    ],
+    "expected": "I am hungry.",
+    "actual": "Please forgive me for my mistakes."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Hello, how are you?"
+    ],
+    "expected": "A natural greeting and a relevant reply about well-being.",
+    "actual": "Hello, I'm fine, how are you?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Good evening! Can we chat for a bit?"
+    ],
+    "expected": "Greet and invite conversation.",
+    "actual": "Of course! Which topic would you like to discuss?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "I left the scarf in the attic.",
+      "You left it in the attic.",
+      "Where did I leave my scarf?"
+    ],
+    "expected": "In the attic.",
+    "actual": "You left it in the attic."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "My appointment is on Tuesday.",
+      "Tuesday, understood.",
+      "Which day did I mention?"
+    ],
+    "expected": "Tuesday.",
+    "actual": "You mentioned Tuesday."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "How many sides does a pentagon have?"
+    ],
+    "expected": "Five.",
+    "actual": "Five."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Say “the sky is clear” in Urdu script only."
+    ],
+    "expected": "آسمان صاف ہے۔",
+    "actual": "Paanch se baat se jumayon ki the sky is clear."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Aap kaise hain?"
+    ],
+    "expected": "Main theek hoon, shukriya.",
+    "actual": "Kya aap hain? Aap kis waqt main aap ne phir bhej kar rahe ho."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Ap kesay hen?"
+    ],
+    "expected": "Main theek hoon, aap sunayein.",
+    "actual": "Kya kis kis kis hen mein aap ne aap kis kis kis system ka batao?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Meri kitaab neeli hai.",
+      "Aap ki kitaab neeli hai.",
+      "Meri kitaab ka rang kya tha?"
+    ],
+    "expected": "Neela.",
+    "actual": "Aap ki kitaab neali hai."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Mera shehar Multan hai.",
+      "Aap ka shehar Multan hai.",
+      "Maine kis shehar ka zikr kiya tha?"
+    ],
+    "expected": "Multan.",
+    "actual": "Multan ka shehar zikr kiya tha."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Ek haftay mein kitnay din hotay hain?"
+    ],
+    "expected": "Saat din.",
+    "actual": "Aap ki haftay mein aap ki kitnay din hotay hain."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "English mein jawab dein, pani ko kya kehte hain?"
+    ],
+    "expected": "Water.",
+    "actual": "Aap ko aap ki mein system ka hobi hoon."
+  }
+]

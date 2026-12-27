@@ -1,0 +1,5 @@
+https://huggingface.co/salarkhannn/Guftagu-Qwen2.5-0.5B-Urdu-English/tree/41c87ef80700d84b849e9e0cbea576fb71e71ebc
+f0bbc365faf92d557c7b0efff5b3096ac480c7e51d2dbbe9b919bbe0133a6f43  v4-C80.safetensors
+0f7e5b85c9d08b357dfb94ec9db3c80452e2382955dd2b6e3f6cf1e43ab37b55  v4-D.safetensors
+ee13395612f6e6ffeed4dcfa6651a2e675b304175552ad1a3f7743173139b175  v4-Demo.safetensors
+e5b8aabc38a0e3a42d14dcb5d3a03df51da98904d2d3dc3d25ba2e41ae17c2fb  v4-F.safetensors

@@ -1,0 +1,18 @@
+{
+  "run": "F",
+  "batch": 8,
+  "limit": 160,
+  "revisions": {
+    "base": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "instruct": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "files": {
+    "/content/evaluation.py": "4e7bf671c5fe3088d2d9722a714ee63719af1bee323ba10f146891a4eab58750",
+    "/content/pipeline.py": "16ec6223acb7797bae51fab853681ae49edaf3066d12650027e8a3135541fda6",
+    "prompts.jsonl": "d56c440ba1a93a50318350ed49d488bf94a04fb5dad7952b051c906ed2f58c3f",
+    "demo-results/runs/C80/adapter/adapter_config.json": "743629576d2a43bdde236ff9d1845261a809f65cf897377451a01bc9877e293a",
+    "demo-results/runs/C80/adapter/adapter_model.safetensors": "f0bbc365faf92d557c7b0efff5b3096ac480c7e51d2dbbe9b919bbe0133a6f43",
+    "demo-results/runs/F/adapter/adapter_config.json": "e3e90b9421d90da30d104528e1c2c9e0849abea3cc3e3f7b77dab1c70a39fd6a",
+    "demo-results/runs/F/adapter/adapter_model.safetensors": "ee13395612f6e6ffeed4dcfa6651a2e675b304175552ad1a3f7743173139b175"
+  }
+}

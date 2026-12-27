@@ -1,0 +1,603 @@
+@font-face {
+  font-family: Urdu;
+  src: url('{{BalooBhaijaan2.ttf}}');
+  font-weight: 400 800;
+}
+@font-face {
+  font-family: DM;
+  src: url('{{DMSans.ttf}}');
+  font-weight: 100 900;
+}
+.gradio-container > main.app {
+  padding: 0 !important;
+  max-width: none !important;
+}
+.gradio-container {
+  max-width: none !important;
+  padding: 0 !important;
+}
+.gradio-container footer:not(#app-shell footer) {
+  display: none !important;
+}
+#guftagu {
+  border-radius: 0;
+  padding: 0;
+  border: none;
+  background: none;
+}
+#app-shell {
+  --page: #ffffff;
+  --rail: #f9f9f9;
+  --paper: white;
+  --line: #e4e4e4;
+  --ink: #171717;
+  --muted: #626262;
+  --accent: #01411c;
+  --hover: #ececec;
+  --bubble: #f3f3f3;
+  --focus: #19633b;
+  display: flex;
+  height: 100dvh;
+  overflow: hidden;
+  background: var(--page);
+  color: var(--ink);
+  font:
+    15px/1.5 DM,
+    Urdu,
+    sans-serif;
+  color-scheme: light;
+}
+#app-shell.night {
+  --page: #212121;
+  --rail: #181818;
+  --paper: #303030;
+  --line: #484848;
+  --ink: #f5f5f5;
+  --muted: #b4b4b4;
+  --accent: #89cc9f;
+  --hover: #373737;
+  --bubble: #303030;
+  --focus: #89cc9f;
+  color-scheme: dark;
+}
+#app-shell * {
+  box-sizing: border-box;
+  color: inherit;
+}
+#app-shell :where(input, textarea, button) {
+  font: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  box-shadow: none;
+}
+#app-shell button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  gap: 9px;
+  transition:
+    background-color 160ms,
+    transform 200ms cubic-bezier(0.34, 1.5, 0.5, 1);
+}
+#app-shell button:enabled:active {
+  transform: translateY(1px);
+  transition-duration: 40ms;
+}
+#app-shell button:hover {
+  background: var(--hover);
+}
+#app-shell button:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+#app-shell :is(input, textarea) {
+  outline: none;
+  min-width: 0;
+  width: 100%;
+}
+#app-shell ::placeholder {
+  color: var(--muted);
+  opacity: 0.9;
+}
+#app-shell :is(button, label, .model) svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex: none;
+}
+#app-shell .icon,
+#app-shell .delete-chat {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  color: var(--muted);
+  flex: none;
+}
+#app-shell aside {
+  display: flex;
+  flex-direction: column;
+  width: 248px;
+  flex: none;
+  background: var(--rail);
+  padding: 0 12px;
+  border-right: 1px solid var(--line);
+}
+#app-shell .brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-left: 8px;
+  height: 66px;
+  flex: none;
+  font: 750 23px DM;
+  letter-spacing: -1px;
+}
+#app-shell .brand #close-sidebar,
+#app-shell #theme {
+  margin-left: auto;
+}
+#app-shell #new-chat,
+#app-shell .search {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 0 9px;
+  height: 38px;
+  flex: none;
+  font-size: 14px;
+  border-radius: 8px;
+}
+#app-shell #new-chat {
+  margin: 12px 0 6px;
+  background: var(--accent);
+  color: var(--paper);
+  font-weight: 600;
+  height: 42px;
+  padding: 0 12px;
+  border-radius: 12px;
+}
+#app-shell #new-chat:hover {
+  filter: brightness(0.93);
+}
+#app-shell .search {
+  padding-left: 12px;
+}
+#app-shell .search:hover {
+  background: var(--hover);
+}
+#app-shell .search:focus-within {
+  box-shadow: inset 0 0 0 1px var(--focus);
+  background: var(--paper);
+}
+#app-shell .search input::placeholder {
+  color: var(--ink);
+  opacity: 1;
+}
+#app-shell h2 {
+  margin: 26px 9px 6px;
+  font: 500 13px DM;
+  color: var(--muted);
+}
+#app-shell aside:has(.empty) h2 {
+  display: none;
+}
+#app-shell aside:has(.search input:placeholder-shown) .empty {
+  display: none;
+}
+#app-shell nav {
+  flex: 1;
+  overflow: auto;
+  scrollbar-width: thin;
+}
+#app-shell .empty {
+  margin: 0 12px;
+  font-size: 14px;
+  color: var(--muted);
+}
+#app-shell .thread {
+  display: flex;
+  align-items: center;
+  border-radius: 10px;
+  padding-right: 4px;
+}
+#app-shell .thread:is(:hover, :focus-within, .selected) {
+  background: var(--hover);
+}
+#app-shell .thread .open-chat {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  text-align: start;
+  font-size: 14px;
+  padding: 6px 9px;
+  line-height: 24px;
+  border-radius: 10px;
+}
+#app-shell .delete-chat {
+  opacity: 0;
+}
+#app-shell .thread:is(:hover, :focus-within) .delete-chat {
+  opacity: 1;
+}
+#app-shell .delete-chat:hover {
+  color: #cf5936;
+}
+#app-shell .delete-chat svg {
+  width: 16px;
+}
+#app-shell .privacy {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 16px 8px;
+  flex: none;
+  font-size: 14px;
+  font-weight: 500;
+  border-top: 1px solid var(--line);
+}
+#app-shell .privacy svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  padding: 8px;
+  background: var(--hover);
+  color: var(--accent);
+  border-radius: 50%;
+}
+#app-shell .privacy small {
+  display: block;
+  color: var(--muted);
+  font: 12px DM;
+}
+#app-shell main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 0;
+  flex: 1;
+  overflow: auto;
+}
+#app-shell header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 0 18px;
+  height: 62px;
+  flex: none;
+}
+#app-shell #title {
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-weight: 550;
+  line-height: 2.4;
+}
+#app-shell #theme svg + svg,
+#app-shell.night #theme svg:first-child,
+#app-shell #shade,
+#app-shell #open-sidebar,
+#app-shell.closed aside {
+  display: none;
+}
+#app-shell.night #theme svg + svg,
+#app-shell.closed #open-sidebar {
+  display: flex;
+}
+#app-shell main {
+  position: relative;
+  isolation: isolate;
+}
+#app-shell .skyline {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  min-width: 0;
+  height: auto;
+  max-height: 26vh;
+  color: var(--accent);
+  opacity: 0.38;
+  pointer-events: none;
+  z-index: -1;
+}
+#app-shell.chatting .skyline {
+  display: none;
+}
+#app-shell #welcome {
+  margin: auto 0 28px;
+  flex: none;
+}
+#app-shell h1 {
+  font: 400 clamp(48px, 4vw, 56px) / 1.55 Urdu;
+  color: var(--accent);
+  text-align: center;
+  margin: 0 !important;
+  padding: 0;
+}
+#app-shell #compose,
+#app-shell #conversation {
+  width: min(720px, calc(100% - 60px));
+  flex: none;
+}
+#app-shell #compose {
+  margin: 0 auto auto;
+  padding-bottom: clamp(40px, 14vh, 220px);
+}
+#app-shell #composer {
+  border: 1px solid var(--line);
+  border-radius: 21px;
+  background: var(--paper);
+  box-shadow:
+    0 12px 34px #0000000b,
+    0 1px 3px #00000009;
+  padding: 15px 14px 12px 18px;
+  margin: 0;
+}
+#app-shell #composer:focus-within {
+  border-color: var(--accent);
+}
+#app-shell:not(.chatting) textarea {
+  max-height: 60px;
+  min-height: 60px;
+  overflow-y: auto;
+}
+#app-shell textarea {
+  display: block;
+  resize: none;
+  max-height: 168px;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 52px;
+}
+#app-shell .toolbar,
+#app-shell .model {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+#app-shell .toolbar {
+  justify-content: space-between;
+  margin-top: 6px;
+}
+#app-shell .model {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+}
+#app-shell .model small {
+  font: inherit;
+}
+#app-shell .model small:before {
+  content: '·';
+  margin-right: 7px;
+}
+#app-shell .model svg {
+  width: 16px;
+}
+#app-shell #composer button {
+  background: #01411c;
+  color: white;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+}
+#app-shell #composer button:disabled {
+  background: var(--hover);
+  color: var(--muted);
+  cursor: default;
+}
+#app-shell #composer button:enabled:hover {
+  background: #07572b;
+}
+#app-shell #composer button svg {
+  width: 20px;
+  height: 20px;
+  stroke-width: 2;
+}
+#app-shell #examples {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 16px 0 0;
+  flex-wrap: wrap;
+}
+#app-shell #examples button {
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  font-size: 13px;
+  line-height: 18px;
+  padding: 7px 11px;
+  gap: 6px;
+  color: var(--ink);
+}
+#app-shell #examples svg {
+  width: 16px;
+  height: 16px;
+  color: var(--accent);
+}
+#app-shell footer {
+  display: none !important;
+}
+#app-shell.chatting footer {
+  display: block !important;
+  color: var(--muted);
+  font-size: 12px;
+  margin: 0;
+  padding: 12px 10px 14px;
+  text-align: center;
+}
+#app-shell #conversation {
+  display: none;
+}
+#app-shell.chatting #welcome,
+#app-shell.chatting #examples {
+  display: none;
+}
+#app-shell.chatting #compose {
+  margin: 0 auto;
+  padding-bottom: 0;
+}
+#app-shell.chatting #conversation {
+  display: block;
+  flex: 1;
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  padding: 12px 2px 24px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  font-size: 17px;
+  line-height: 1.8;
+}
+#app-shell #conversation [dir='auto']:dir(rtl),
+#app-shell textarea:dir(rtl) {
+  line-height: 1.35;
+  font-size: 22px;
+}
+#app-shell .user {
+  width: fit-content;
+  max-width: 85%;
+  margin: 0 0 22px auto;
+  padding: 9px 18px;
+  background: var(--bubble);
+  border-radius: 20px 20px 4px 20px;
+}
+#app-shell :is(.assistant, .streaming, .pending, .failure) {
+  margin: 0 0 38px;
+}
+#app-shell .pending {
+  color: var(--muted);
+}
+#app-shell :is(.failure, #warning) {
+  color: var(--accent);
+}
+@media (min-width: 761px) {
+  #app-shell aside {
+    position: absolute;
+    z-index: 1;
+    inset: 0 auto 0 0;
+  }
+  #app-shell:not(.closed) main {
+    margin-left: 248px;
+  }
+  #app-shell main {
+    transition: margin-left 200ms ease-out;
+  }
+}
+@media (hover: none) {
+  #app-shell .delete-chat {
+    opacity: 1;
+  }
+}
+@media (max-width: 760px) {
+  #app-shell aside {
+    position: fixed;
+    inset: 0 auto 0 0;
+    z-index: 10;
+    width: min(300px, 88vw);
+  }
+  #app-shell:not(.closed) #shade {
+    display: block;
+    position: fixed;
+    inset: 0;
+    background: #14191555;
+    z-index: 9;
+  }
+  #app-shell header {
+    padding: 0 12px;
+    height: 56px;
+    gap: 8px;
+  }
+  #app-shell #compose,
+  #app-shell #conversation {
+    width: calc(100% - 28px);
+  }
+  #app-shell #welcome {
+    margin-bottom: 22px;
+  }
+  #app-shell .skyline {
+    width: 100%;
+    height: min(18vh, 32vw);
+  }
+  #app-shell #compose {
+    padding-bottom: 12vh;
+  }
+  #app-shell #examples {
+    gap: 6px;
+  }
+  #app-shell #examples button {
+    padding: 7px 9px;
+    font-size: 12px;
+    gap: 4px;
+  }
+  #app-shell #examples svg {
+    width: 14px;
+  }
+  #app-shell #composer {
+    padding: 12px 12px 10px 15px;
+  }
+  #app-shell .model small {
+    max-width: 110px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  #app-shell.chatting footer {
+    font-size: 11px;
+  }
+}
+#app-shell.closed #title:empty:before {
+  content: 'Guftagu';
+  font: 750 21px DM;
+  letter-spacing: -1px;
+}
+@media (max-height: 545px) {
+  #app-shell #welcome {
+    display: none;
+  }
+  #app-shell .skyline {
+    display: none;
+  }
+  #app-shell:not(.chatting) #compose {
+    margin: auto;
+    padding-bottom: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  #app-shell button:enabled:active {
+    transform: none;
+  }
+  #app-shell main,
+  #app-shell button {
+    transition: none;
+  }
+}
+@media (max-width: 350px) {
+  #app-shell #examples button {
+    padding-inline: 5px;
+  }
+}
+#app-shell .pending:before,
+#app-shell .assistant:before,
+#app-shell .streaming:before {
+  content: 'Guftagu';
+  display: block;
+  font: 700 13px DM;
+  color: var(--accent);
+  margin-bottom: 5px;
+}

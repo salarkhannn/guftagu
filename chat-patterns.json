@@ -1,0 +1,41 @@
+{
+ "ur": {
+  "hello":["ہیلو","سلام","آداب","شام بخیر","صبح بخیر","السلام علیکم","ہیلو دوست","سلام جناب","السلام علیکم دوست","آداب دوست","ارے سلام","سلام عرض ہے"],
+  "health":["آپ کیسے ہیں","کیا حال ہے","آپ کی طبیعت کیسی ہے","آپ خیریت سے ہیں","مزاج بخیر ہیں","سب ٹھیک ہے","تم کیسے ہو","کیسے مزاج ہیں","آپ کا حال کیسا ہے","آپ کیسی ہیں"],
+  "replies":["میں ٹھیک ہوں، شکریہ! آپ سنائیں؟","جی، میں خیریت سے ہوں۔ آپ کا کیا حال ہے؟","سب اچھا ہے، شکریہ۔ آپ کیسے ہیں؟"],
+  "ask":["میں کچھ پوچھنا چاہتا ہوں","کیا آپ میرا سوال سنیں گے","کچھ پوچھوں","میں ایک بات پوچھ سکتی ہوں","ذرا میری مدد کریں گے"],
+  "invite":["جی ضرور، اپنا سوال بتائیں۔","بالکل، آپ کیا پوچھنا چاہتے ہیں؟","ضرور، میں سن رہا ہوں۔"],
+  "age":"{name} کی عمر {n} سال ہے۔ {name} کی عمر کیا ہے؟",
+  "age_reply":"{name} کی عمر {n} سال ہے۔",
+  "place":"{name} کا گھر {city} میں ہے۔ {name} کا گھر کہاں ہے؟",
+  "place_reply":"{city} میں۔",
+  "names":["احمد","کریم","فاطمہ","کاشف","مریم","حسن","زہرہ","حمزہ"],
+  "cities":["کوئٹہ","لاہور","اسلام آباد","سیالکوٹ","پشاور","کراچی","سکھر","حیدرآباد"]
+ },
+ "roman": {
+  "hello":["Hi","Hello","Salam","Salaam","Aoa","Assalam o alaikum","Assalamualaikum","Aray dost","Adaab","Salam ji","Salam dost","Hello janab"],
+  "health":["aap kaise hain","ap kese ho","aap kaisay hain","kya haal hai","kia haal he","kese hain aap","sab khairiyat hai","tum theek ho","kaisa chal raha hai","tabiyat kaisi he"],
+  "replies":["Main theek hoon, shukriya! Aap sunayein?","Ji, main bilkul theek hun. Aap ka kya haal hai?","Sab theek hai, shukriya. Aap kaise hain?"],
+  "ask":["aik baat poochun","ek sawaal hai mera","kuch pooch sakta hun","meri help karenge","kya mein sawal pooch loon"],
+  "invite":["Ji zaroor, apna sawal batayein.","Bilkul, aap kya poochna chahte hain?","Haan zaroor, main sun raha hoon."],
+  "age":"{name} ki umar {n} saal hai. {name} ki age kya hai?",
+  "age_reply":"{name} ki umar {n} saal hai.",
+  "place":"{name} ka ghar {city} mein hai. {name} ka ghar kahan hai?",
+  "place_reply":"{city} mein.",
+  "names":["Ahmed","Kareem","Fatima","Kashif","Maryam","Hasan","Zahra","Hamza"],
+  "cities":["Quetta","Lahore","Islamabad","Sialkot","Peshawar","Karachi","Sukkur","Hyderabad"]
+ },
+ "en": {
+  "hello":["Hi","Hello","Good morning","Good afternoon","Good evening","Hi friend","Hey","Hello there"],
+  "health":["how are you","how are you doing","is everything okay","how have you been","are you well","how's it going"],
+  "replies":["I'm doing well, thanks. How about you?","All good here! How are you?","I'm fine, thank you. How are things with you?"],
+  "ask":["can I ask something","can you help me","do you have time for a question","may I ask a quick question"],
+  "invite":["Of course! What would you like to ask?","Sure, go ahead.","Yes, I'm listening. What's your question?"],
+  "age":"{name} is {n} years old. What is the age of {name}?",
+  "age_reply":"{name} is {n} years old.",
+  "place":"{name} lives in {city}. Where does {name} live?",
+  "place_reply":"In {city}.",
+  "names":["Noor","Robin","Claire","Adam","Mia","Ruth","Alan","Avery"],
+  "cities":["London","Paris","Rome","Berlin","Oslo","Dublin","Sydney","Cairo"]
+ }
+}

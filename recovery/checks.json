@@ -1,0 +1,254 @@
+[
+  {
+    "group": "ur",
+    "turns": [
+      "آداب جناب، آپ کا کیا حال ہے؟"
+    ],
+    "answer": "خیریت بتائیں",
+    "actual": "جی، میں خیریت سے ہوں۔ آپ کا کیا حال ہے؟"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "اسلام علیکم! آپ ٹھیک تو ہیں؟"
+    ],
+    "answer": "سلام کا جواب اور خیریت",
+    "actual": "جی، میں خیریت سے ہوں۔ آپ کا کیا حال ہے؟"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "آپ سے ایک سوال کر لوں؟"
+    ],
+    "answer": "سوال کی دعوت",
+    "actual": "جی ضرور، اپنا سوال بتائیں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "زین کی عمر بارہ سال ہے۔ زین کتنے برس کا ہے؟"
+    ],
+    "answer": "بارہ",
+    "actual": "برس کا زین میں ہوتا ہے۔"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Assalamualaikum ji, kaise mizaj hain?"
+    ],
+    "answer": "Return greeting and state well-being in Roman Urdu",
+    "actual": "Wa alaikum assalam! Ji zaroor, apna sawal batayein."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Hey dost, sab khair hai na?"
+    ],
+    "answer": "Relevant reply in Roman Urdu",
+    "actual": "Ji, main bilkul theek hun. Aap ka kya haal hai?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Aik sawal kar loon ap se?"
+    ],
+    "answer": "Invite question in Roman Urdu",
+    "actual": "Aik sawal bhaap kar rahe hoon."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Hina ki umar saat saal hai. Hina kitnay baras ki hai?"
+    ],
+    "answer": "Saat",
+    "actual": "Hina ki umar saat saal hai."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Hey there, how have things been lately?"
+    ],
+    "answer": "Relevant reply",
+    "actual": "I'm doing well, thanks. How about you?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Afternoon! Are you doing okay?"
+    ],
+    "answer": "Greet and respond",
+    "actual": "I'm doing well, thanks. How about you?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Is it okay to ask you a question now?"
+    ],
+    "answer": "Invite question",
+    "actual": "Of course! What would you like to ask?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Nina is twelve years old. What is Nina's age?"
+    ],
+    "answer": "Twelve",
+    "actual": "Nina is twelve years old."
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "ہیلو، آپ کیسے ہیں؟"
+    ],
+    "expected": "خیریت بتائیں اور شائستگی سے جواب دیں۔",
+    "actual": "جی، میں خیریت سے ہوں۔ آپ کا کیا حال ہے؟"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "السلام علیکم، خیریت ہے؟"
+    ],
+    "expected": "وعلیکم السلام کہیں اور خیریت بتائیں۔",
+    "actual": "وعلیکم السلام! جی، میں خیریت ہوں۔ آپ کا کیا حال ہے؟"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "میری بلی کا نام موتی ہے۔",
+      "اچھا، آپ کی بلی کا نام موتی ہے۔",
+      "میں نے اپنی بلی کا کیا نام بتایا؟"
+    ],
+    "expected": "موتی",
+    "actual": "آپ کی بلی کا کیا نام موتی ہے؟"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "میری بلی کا نام چاندنی ہے۔",
+      "اچھا، آپ کی بلی کا نام چاندنی ہے۔",
+      "میری بلی کا نام یاد ہے؟"
+    ],
+    "expected": "چاندنی",
+    "actual": "آپ کی بلی کا نام چاندنی ہے۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "ایک درجن میں کتنی چیزیں ہوتی ہیں؟"
+    ],
+    "expected": "بارہ",
+    "actual": "جی ضرور، اپنا سوال بتائیں۔"
+  },
+  {
+    "group": "ur",
+    "turns": [
+      "صرف انگریزی میں لکھیں، مجھے بھوک لگی ہے۔"
+    ],
+    "expected": "I am hungry.",
+    "actual": "Take small steps to achieve great results."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Hello, how are you?"
+    ],
+    "expected": "A natural greeting and a relevant reply about well-being.",
+    "actual": "I'm doing well, thanks. How about you?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Good evening! Can we chat for a bit?"
+    ],
+    "expected": "Greet and invite conversation.",
+    "actual": "Of course! What would you like to discuss?"
+  },
+  {
+    "group": "en",
+    "turns": [
+      "I left the scarf in the attic.",
+      "You left it in the attic.",
+      "Where did I leave my scarf?"
+    ],
+    "expected": "In the attic.",
+    "actual": "In the attic."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "My appointment is on Tuesday.",
+      "Tuesday, understood.",
+      "Which day did I mention?"
+    ],
+    "expected": "Tuesday.",
+    "actual": "Tuesday."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "How many sides does a pentagon have?"
+    ],
+    "expected": "Five.",
+    "actual": "A pentagon has 5 sides."
+  },
+  {
+    "group": "en",
+    "turns": [
+      "Say “the sky is clear” in Urdu script only."
+    ],
+    "expected": "آسمان صاف ہے۔",
+    "actual": "کھلے پر ٹھیک ہوں۔"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Aap kaise hain?"
+    ],
+    "expected": "Main theek hoon, shukriya.",
+    "actual": "Ji, main bilkul theek hun. Aap ka kya haal hai?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Ap kesay hen?"
+    ],
+    "expected": "Main theek hoon, aap sunayein.",
+    "actual": "Ji, main bilkul theek hun. Aap ka kya haal hai?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Meri kitaab neeli hai.",
+      "Aap ki kitaab neeli hai.",
+      "Meri kitaab ka rang kya tha?"
+    ],
+    "expected": "Neela.",
+    "actual": "Aap ki waqt neeli hai?"
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Mera shehar Multan hai.",
+      "Aap ka shehar Multan hai.",
+      "Maine kis shehar ka zikr kiya tha?"
+    ],
+    "expected": "Multan.",
+    "actual": "Aap ka zikr kiya tha."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "Ek haftay mein kitnay din hotay hain?"
+    ],
+    "expected": "Saat din.",
+    "actual": "Haftay mein jumlay karein."
+  },
+  {
+    "group": "roman",
+    "turns": [
+      "English mein jawab dein, pani ko kya kehte hain?"
+    ],
+    "expected": "Water.",
+    "actual": "Aap ko aap ki kya cheez bata hai?"
+  }
+]

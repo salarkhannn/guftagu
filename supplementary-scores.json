@@ -1,0 +1,30 @@
+{
+  "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:2|space:no|version:2.5.1",
+  "results": {
+    "base": {
+      "copies_of_60": 0,
+      "ur_to_en": 0.0,
+      "en_to_ur": 3.386
+    },
+    "instruct": {
+      "copies_of_60": 1,
+      "ur_to_en": 2.692,
+      "en_to_ur": 8.944
+    },
+    "D": {
+      "copies_of_60": 14,
+      "ur_to_en": 21.154,
+      "en_to_ur": 7.188
+    },
+    "F": {
+      "copies_of_60": 13,
+      "ur_to_en": 14.626,
+      "en_to_ur": 7.533
+    },
+    "Demo": {
+      "copies_of_60": 1,
+      "ur_to_en": 16.384,
+      "en_to_ur": 12.142
+    }
+  }
+}

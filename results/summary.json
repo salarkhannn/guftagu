@@ -1,0 +1,259 @@
+{
+  "runs": {
+    "base": {
+      "all": {
+        "n": 60,
+        "correctness": 2.1,
+        "instruction": 1.75,
+        "language": 1.8333333333333333,
+        "score": 1.8944444444444444,
+        "target_accuracy": 0.8148148148148148,
+        "target_n": 54,
+        "truncated": 39
+      },
+      "en": {
+        "n": 30,
+        "correctness": 2.2,
+        "instruction": 1.8333333333333333,
+        "language": 1.9666666666666666,
+        "score": 2.0,
+        "target_accuracy": 1,
+        "target_n": 27,
+        "truncated": 13
+      },
+      "ur": {
+        "n": 30,
+        "correctness": 2,
+        "instruction": 1.6666666666666667,
+        "language": 1.7,
+        "score": 1.788888888888889,
+        "target_accuracy": 0.6296296296296297,
+        "target_n": 27,
+        "truncated": 26
+      },
+      "qa": {
+        "n": 20,
+        "correctness": 1.7,
+        "instruction": 1.5,
+        "language": 1.75,
+        "score": 1.65,
+        "target_accuracy": 1,
+        "target_n": 15,
+        "truncated": 12
+      },
+      "summary": {
+        "n": 20,
+        "correctness": 3.2,
+        "instruction": 2.4,
+        "language": 2.55,
+        "score": 2.716666666666667,
+        "target_accuracy": 1,
+        "target_n": 19,
+        "truncated": 9
+      },
+      "translation": {
+        "n": 20,
+        "correctness": 1.4,
+        "instruction": 1.35,
+        "language": 1.2,
+        "score": 1.3166666666666667,
+        "target_accuracy": 0.5,
+        "target_n": 20,
+        "truncated": 18
+      }
+    },
+    "instruct": {
+      "all": {
+        "n": 60,
+        "correctness": 2.25,
+        "instruction": 2.1,
+        "language": 2.283333333333333,
+        "score": 2.2111111111111112,
+        "target_accuracy": 0.85,
+        "target_n": 60,
+        "truncated": 31
+      },
+      "en": {
+        "n": 30,
+        "correctness": 2.7333333333333334,
+        "instruction": 2.6666666666666665,
+        "language": 3.033333333333333,
+        "score": 2.811111111111111,
+        "target_accuracy": 1,
+        "target_n": 30,
+        "truncated": 5
+      },
+      "ur": {
+        "n": 30,
+        "correctness": 1.7666666666666666,
+        "instruction": 1.5333333333333334,
+        "language": 1.5333333333333334,
+        "score": 1.6111111111111112,
+        "target_accuracy": 0.7,
+        "target_n": 30,
+        "truncated": 26
+      },
+      "qa": {
+        "n": 20,
+        "correctness": 2.75,
+        "instruction": 2.75,
+        "language": 2.95,
+        "score": 2.8166666666666664,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 14
+      },
+      "summary": {
+        "n": 20,
+        "correctness": 2.8,
+        "instruction": 2.55,
+        "language": 2.9,
+        "score": 2.75,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 8
+      },
+      "translation": {
+        "n": 20,
+        "correctness": 1.2,
+        "instruction": 1,
+        "language": 1,
+        "score": 1.0666666666666667,
+        "target_accuracy": 0.55,
+        "target_n": 20,
+        "truncated": 9
+      }
+    },
+    "D": {
+      "all": {
+        "n": 60,
+        "correctness": 2.316666666666667,
+        "instruction": 2.283333333333333,
+        "language": 2.2666666666666666,
+        "score": 2.2888888888888888,
+        "target_accuracy": 1,
+        "target_n": 60,
+        "truncated": 6
+      },
+      "en": {
+        "n": 30,
+        "correctness": 2.8,
+        "instruction": 2.7333333333333334,
+        "language": 2.8,
+        "score": 2.7777777777777777,
+        "target_accuracy": 1,
+        "target_n": 30,
+        "truncated": 5
+      },
+      "ur": {
+        "n": 30,
+        "correctness": 1.8333333333333333,
+        "instruction": 1.8333333333333333,
+        "language": 1.7333333333333334,
+        "score": 1.8,
+        "target_accuracy": 1,
+        "target_n": 30,
+        "truncated": 1
+      },
+      "qa": {
+        "n": 20,
+        "correctness": 2.5,
+        "instruction": 2.5,
+        "language": 2.6,
+        "score": 2.533333333333333,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 1
+      },
+      "summary": {
+        "n": 20,
+        "correctness": 3.35,
+        "instruction": 3.35,
+        "language": 3.2,
+        "score": 3.3,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 0
+      },
+      "translation": {
+        "n": 20,
+        "correctness": 1.1,
+        "instruction": 1,
+        "language": 1,
+        "score": 1.0333333333333332,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 5
+      }
+    },
+    "F": {
+      "all": {
+        "n": 60,
+        "correctness": 2.3,
+        "instruction": 2.283333333333333,
+        "language": 2.25,
+        "score": 2.2777777777777777,
+        "target_accuracy": 1,
+        "target_n": 60,
+        "truncated": 3
+      },
+      "en": {
+        "n": 30,
+        "correctness": 2.966666666666667,
+        "instruction": 2.966666666666667,
+        "language": 3,
+        "score": 2.977777777777778,
+        "target_accuracy": 1,
+        "target_n": 30,
+        "truncated": 3
+      },
+      "ur": {
+        "n": 30,
+        "correctness": 1.6333333333333333,
+        "instruction": 1.6,
+        "language": 1.5,
+        "score": 1.5777777777777777,
+        "target_accuracy": 1,
+        "target_n": 30,
+        "truncated": 0
+      },
+      "qa": {
+        "n": 20,
+        "correctness": 2.65,
+        "instruction": 2.8,
+        "language": 2.75,
+        "score": 2.7333333333333334,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 0
+      },
+      "summary": {
+        "n": 20,
+        "correctness": 3.1,
+        "instruction": 3,
+        "language": 3,
+        "score": 3.033333333333333,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 0
+      },
+      "translation": {
+        "n": 20,
+        "correctness": 1.15,
+        "instruction": 1.05,
+        "language": 1,
+        "score": 1.0666666666666667,
+        "target_accuracy": 1,
+        "target_n": 20,
+        "truncated": 3
+      }
+    }
+  },
+  "F_minus_D": {
+    "mean": -0.01111111111111112,
+    "ci95": [
+      -0.19444444444444448,
+      0.17777777777777776
+    ]
+  }
+}

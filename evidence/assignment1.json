@@ -1,0 +1,17 @@
+{
+  "val": {
+    "bytes": 14404357,
+    "documents": 7710,
+    "sha256": "0876e235bdd96e7e2c86ff51f5c6fdf41fe0b3e9b571f266668bd0333ee30999"
+  },
+  "test": {
+    "bytes": 14794228,
+    "documents": 7539,
+    "sha256": "760d32d4edbd0cd412092d36d0d5a173bdfd2bbe8dc542cabcd641535a106a66"
+  },
+  "train": {
+    "bytes": 1510127138,
+    "documents": 761570,
+    "sha256": "3f318243c58cca77ef597da960eb1e8352bdf36477fbb219c59aeed6bc35b127"
+  }
+}

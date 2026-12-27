@@ -1,0 +1,14 @@
+{
+  "run": "instruct",
+  "batch": 8,
+  "limit": 160,
+  "revisions": {
+    "base": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "instruct": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "files": {
+    "/content/evaluation.py": "4e7bf671c5fe3088d2d9722a714ee63719af1bee323ba10f146891a4eab58750",
+    "/content/pipeline.py": "16ec6223acb7797bae51fab853681ae49edaf3066d12650027e8a3135541fda6",
+    "prompts.jsonl": "d56c440ba1a93a50318350ed49d488bf94a04fb5dad7952b051c906ed2f58c3f"
+  }
+}
